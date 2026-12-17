@@ -1,0 +1,12 @@
+{
+  "name": "practice",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "zod": "^4.6.7",
+    "playwright": "^1.66.0",
+    "npx": "^10.2.2",
+    "node": "^27.0.0-alpha.0.3.0",
+    "nvm": "^0.0.4"
+  }
+}
